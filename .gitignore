@@ -1,0 +1,15 @@
+*.env
+env/*
+*.pyc
+*__init__.py
+db.sqlite3
+prod
+src/*/migrations/
+media
+src/*/profile-photo/
+src/dump.rdb
+
+venv/
+.venv
+.venv/
+src/.venv/
